@@ -1,0 +1,6 @@
+{
+  "name": "MS World Travel Club",
+  "description": "Premium travel companion app for MS World Travels.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
